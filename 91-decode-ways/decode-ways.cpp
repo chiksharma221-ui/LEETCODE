@@ -13,7 +13,8 @@ public:
         int result=solve(i+1,n,s,dp);
         if(i+1<n)
         {
-            if(s[i]=='1' || s[i]=='2' && s[i+1]<='6')
+            int num=(s[i]-'0')*10+(s[i+1]-'0');
+            if(num>=10 && num<=26)
             {
                 result+=solve(i+2,n,s,dp);
             }
